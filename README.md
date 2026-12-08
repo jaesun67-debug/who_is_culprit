@@ -6,6 +6,10 @@
 
 외부 백엔드 없이 순수 HTML/CSS/JS로 돌아갑니다. 설치 없이 브라우저에서 바로 시작합니다.
 
+| 타이틀 | 게임 (라운드) | 결과 |
+|---|---|---|
+| <img src="docs/01-title.png" width="240"> | <img src="docs/02-game.png" width="240"> | <img src="docs/04-result.png" width="240"> |
+
 ---
 
 ## 무엇을 만들었나 (M1~M3)
