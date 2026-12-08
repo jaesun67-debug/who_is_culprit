@@ -2,7 +2,7 @@
 
 가면을 쓴 8명 중 범인 1명을 찾는 3분 추리 게임. **혼자 하기(나 + AI 7명)** 완성판입니다.
 
-**바로 플레이 → https://jaesun67-debug.github.io/who-is-culprit/**
+**바로 플레이 → https://jaesun67-debug.github.io/who_is_culprit/**
 
 외부 백엔드 없이 순수 HTML/CSS/JS로 돌아갑니다. 설치 없이 브라우저에서 바로 시작합니다.
 
