@@ -1,0 +1,28 @@
+{
+  "animals": [
+    { "id": "cat",      "name": "고양이",   "fur": "#F6AC55", "accent": "#E86A6A", "trait": "새침하고 관찰이 빠름" },
+    { "id": "fox",      "name": "여우",     "fur": "#ED7A3C", "accent": "#FFF1DC", "trait": "말재주가 좋음" },
+    { "id": "owl",      "name": "부엉이",   "fur": "#8E6CC9", "accent": "#F2B33D", "trait": "밤새 생각만 함" },
+    { "id": "rabbit",   "name": "토끼",     "fur": "#F2EDE4", "accent": "#F09AA8", "trait": "놀라기를 잘함" },
+    { "id": "bear",     "name": "곰",       "fur": "#A9744F", "accent": "#E8C79E", "trait": "묵직하고 느긋함" },
+    { "id": "penguin",  "name": "펭귄",     "fur": "#3B4A5A", "accent": "#F2B33D", "trait": "표정이 잘 안 읽힘" },
+    { "id": "squirrel", "name": "다람쥐",   "fur": "#C98A4B", "accent": "#E8C79E", "trait": "부산스럽고 잔머리 굴림" },
+    { "id": "raccoon",  "name": "너구리",   "fur": "#8E99A6", "accent": "#3A4048", "trait": "수상한 데를 잘 봄" },
+    { "id": "frog",     "name": "개구리",   "fur": "#6CC05C", "accent": "#F5F0D8", "trait": "먼저 튀어나감" },
+    { "id": "sheep",    "name": "양",       "fur": "#F5F1E8", "accent": "#F2C4A8", "trait": "순해 보이지만 고집 셈" },
+    { "id": "panda",    "name": "판다",     "fur": "#FBF7F0", "accent": "#2B2118", "trait": "느리고 정확함" },
+    { "id": "wolf",     "name": "늑대",     "fur": "#808C99", "accent": "#E6E9EC", "trait": "말수가 적고 날카로움" }
+  ],
+  "colors": [
+    { "id": "red",    "name": "빨강", "hex": "#E0453F", "soft": "#F3A9A6" },
+    { "id": "blue",   "name": "파랑", "hex": "#2F6FE0", "soft": "#A6BFF3" },
+    { "id": "green",  "name": "초록", "hex": "#2FA35A", "soft": "#A6DDBB" },
+    { "id": "yellow", "name": "노랑", "hex": "#E8B52A", "soft": "#F2DCA6" }
+  ],
+  "props": [
+    { "id": "hat",     "name": "모자" },
+    { "id": "ribbon",  "name": "리본" },
+    { "id": "glasses", "name": "안경" },
+    { "id": "cane",    "name": "지팡이" }
+  ]
+}
