@@ -261,7 +261,7 @@ em { font-style: normal; }
 
 /* ================= 테이블 ================= */
 .stage { flex: 1; min-height: 0; display: flex; padding: 2px 8px 4px; }
-.table { position: relative; flex: 1; min-height: 0; }
+.table { position: relative; flex: 1; min-height: 0; height: 100%; max-height: 620px; align-self: center; }
 .felt {
   position: absolute; left: 12%; right: 12%; top: 13%; bottom: 13%;
   border-radius: 50%;
