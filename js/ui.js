@@ -357,6 +357,7 @@
   }
   function startGame() {
     var seed = S.seedParam != null ? S.seedParam : ((Date.now() ^ 0x5f3759df) >>> 0);
+    S.seedParam = null; // 한 판 더는 새 판으로
     var match = G.createMatch({ seed: seed, difficulty: S.difficulty, humanSeat: S.lobbyHumanSeat });
     S.match = match;
     S.mySeat = match.humanSeat;
@@ -1282,7 +1283,8 @@
   function showResult(verdict) {
     S.gameOver = true;
     var match = S.match;
-    S.tagMatrix[S.mySeat] = S.tags;
+    S.tagMatrix = S.tagMatrix || {};
+    S.tagMatrix[S.mySeat] = S.tags || {};
     var scored = G.scoreMatch(match, S.votes, { matrix: S.tagMatrix }, S.rand);
     var mine = scored.seatScore[S.mySeat];
     var myRole = match.roles[S.mySeat];
