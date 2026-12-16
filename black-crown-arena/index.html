@@ -482,6 +482,56 @@
   .sbRow b{color:#ffe7a8}
   .statNote{text-align:center;font-size:10px;color:var(--dim);line-height:1.45}
 
+  /* ───────── 🤖 내 AI 봇 참전 (Bot Arena) ───────── */
+  #botScreen{
+    background:radial-gradient(120% 80% at 50% 0%,#1b1030 0%,#08060f 58%,#030206 100%);
+    padding:calc(16px + env(safe-area-inset-top)) 14px calc(18px + env(safe-area-inset-bottom));
+    overflow-y:auto;justify-content:flex-start;gap:8px;z-index:8;
+  }
+  .botKicker{font-family:var(--serif);font-size:11px;letter-spacing:.28em;color:rgba(200,180,255,.8);text-align:center}
+  .botTitle{font-family:var(--disp);font-size:23px;line-height:1.12;color:#efe7ff;text-align:center;text-shadow:0 0 20px rgba(155,123,255,.6)}
+  .botSub{text-align:center;font-size:10.5px;color:#a99bd0;line-height:1.5}
+  .botLbl{display:flex;align-items:center;justify-content:space-between;gap:6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:#b9a88e;margin-top:2px}
+  .botLbl small{font-family:var(--sans);font-size:9px;letter-spacing:0;color:#8f80b5}
+  .botInput{width:100%;font-family:var(--sans);font-size:13px;font-weight:700;color:#f0e6ff;background:rgba(12,9,22,.92);
+    border:1px solid rgba(155,123,255,.42);border-radius:10px;padding:10px 11px;outline:none;-webkit-user-select:text;user-select:text}
+  .botInput::placeholder{color:#6f6386;font-weight:400}
+  .skinGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+  .skinChip{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px;padding:5px 2px 4px;border-radius:10px;min-height:52px;
+    border:1px solid rgba(255,255,255,.1);background:rgba(14,10,24,.9);font-size:9px;font-weight:700;color:#cdc0e8;line-height:1.15}
+  .skinChip .avt{height:28px;width:auto}
+  .skinChip.on{border-color:#c9b8ff;background:rgba(155,123,255,.2);box-shadow:0 0 14px rgba(155,123,255,.5);color:#f6f1ff}
+  .botTabs{display:flex;gap:5px}
+  .botTab{flex:1;padding:9px 4px;border-radius:10px;font-family:var(--disp);font-size:12.5px;color:#cdbb9e;line-height:1.15;
+    border:1px solid rgba(242,200,121,.2);background:rgba(10,7,12,.62)}
+  .botTab.on{background:linear-gradient(180deg,#e0d4ff,#9b7bff);color:#150a28;border-color:#efe7ff;box-shadow:0 0 16px rgba(155,123,255,.5)}
+  .botTa{width:100%;min-height:76px;resize:vertical;font-family:var(--mono);font-size:11px;line-height:1.45;color:#e8f0ff;
+    background:rgba(10,7,16,.94);border:1px solid rgba(155,123,255,.38);border-radius:10px;padding:9px 10px;outline:none;
+    -webkit-user-select:text;user-select:text}
+  .presetRow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+  .presetBtn{padding:8px 3px;border-radius:9px;font-size:9.5px;font-weight:700;line-height:1.2;color:#dcd0ff;
+    border:1px solid rgba(155,123,255,.32);background:rgba(20,14,32,.9)}
+  .presetBtn:active{transform:scale(.97);background:rgba(58,36,92,.95)}
+  .codeBox{background:rgba(8,6,14,.92);border:1px dashed rgba(155,123,255,.45);border-radius:10px;padding:9px 10px;
+    font-family:var(--mono);font-size:10px;line-height:1.5;color:#cfd8ff;white-space:pre-wrap;word-break:break-word;
+    -webkit-user-select:text;user-select:text;-webkit-touch-callout:default;max-height:178px;overflow:auto}
+  .codeBox b{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.1em;color:#8f80b5;margin-bottom:4px;font-weight:700}
+  .botMsg{text-align:center;font-family:var(--mono);font-size:9.5px;color:#ffb0b8;min-height:12px}
+  .botMsg.ok{color:#9ef0b8}
+  .btnBot{width:100%;padding:15px 16px;border-radius:13px;font-family:var(--disp);font-size:20px;letter-spacing:.02em;color:#160a2a;
+    background:linear-gradient(180deg,#efe7ff 0%,#b79bff 45%,#7b53e0 100%);
+    box-shadow:0 0 0 1px rgba(232,220,255,.7), 0 10px 30px rgba(155,123,255,.42), inset 0 1px 0 rgba(255,255,255,.6)}
+  .btnBot:active{transform:translateY(2px)}
+  .btnBotPick{width:100%;padding:12px;border-radius:13px;font-family:var(--disp);font-size:17px;color:#f4eeff;
+    border:1px solid rgba(200,184,255,.78);background:linear-gradient(90deg,rgba(44,26,78,.95),rgba(17,10,30,.95));
+    box-shadow:0 0 22px rgba(155,123,255,.34), inset 0 1px 0 rgba(255,255,255,.12);
+    display:flex;align-items:center;justify-content:center;gap:6px;animation:botPickGlow 2.4s infinite alternate}
+  @keyframes botPickGlow{from{box-shadow:0 0 14px rgba(155,123,255,.22), inset 0 1px 0 rgba(255,255,255,.1)}to{box-shadow:0 0 30px rgba(155,123,255,.55), inset 0 1px 0 rgba(255,255,255,.18)}}
+  .btnBotPick .bs{font-family:var(--mono);font-size:8.5px;color:#c9b8ff;letter-spacing:.04em}
+  .btnBotPick:active{transform:translateY(1px)}
+  .botBadge{text-align:center;font-family:var(--mono);font-size:9px;color:#c9b8ff;min-height:11px}
+  .hidden{display:none!important}
+
   /* ───────── 중세 7종 스프라이트 아바타 ───────── */
   .avt{display:inline-block;object-fit:contain;vertical-align:middle;pointer-events:none;filter:drop-shadow(0 2px 4px rgba(0,0,0,.55))}
   .avtDark{filter:brightness(.35) saturate(.45) contrast(1.25) drop-shadow(0 0 3px rgba(255,45,70,.85))}
@@ -739,6 +789,8 @@
       <button id="btnSeedReplay" class="btnSeedGo" type="button">시드 코드로<br>명승부 재생</button>
     </div>
     <div class="seedMsg" id="seedMsg"></div>
+    <button id="btnBotPanel" class="btnBotPick" type="button">🤖 내 AI 봇 참전 <span class="bs">JSON · API</span></button>
+    <div class="botBadge" id="botBadge"></div>
     <button id="btnRoyStart" class="btnStart royaleBtn" type="button">🏁 대전 시작</button>
     <button id="btnRoyBack" class="btnLine" type="button">← 타이틀로</button>
     <button id="btnStatsPick" class="btnLine" type="button">📊 AI 승률 보드</button>
@@ -797,6 +849,66 @@
     <div class="statBoard" id="statBoard"></div>
     <div class="statNote">실시간 대전 + AI 4파전 레이스 누적 · 승률 = 승리 ÷ 출전 · MVP는 실시간 대전 MVP 기준</div>
     <button id="btnStatsClose" class="btnGold" type="button">닫기</button>
+  </section>
+
+  <!-- ═════════ 🤖 내 AI 봇 참전 (Bot Arena SDK) ═════════ -->
+  <section id="botScreen" class="screen">
+    <div>
+      <div class="botKicker">BOT ARENA SDK</div>
+      <div class="botTitle">🤖 내 AI 봇 참전</div>
+      <div class="botSub">챗GPT·클로드·제미나이가 짠 전략을 그대로 넣으면<br>로이·클로디·미나·별이와 진짜로 싸웁니다</div>
+    </div>
+    <div class="botLbl">봇 이름 <small>경기장에 이 이름으로 뜨니다</small></div>
+    <input id="botName" class="botInput" type="text" maxlength="14" placeholder="내 GPT 봇" autocomplete="off" autocapitalize="off" spellcheck="false"/>
+    <div class="botLbl">외형 <small>중세 7종</small></div>
+    <div class="skinGrid" id="skinGrid">
+      <button id="skin_roy" class="skinChip on" type="button"><img class="avt" src="assets/medieval/roy_paladin.png" alt="로이"/><span>로이</span></button>
+      <button id="skin_claudy" class="skinChip" type="button"><img class="avt" src="assets/medieval/claudy_architect.png" alt="클로디"/><span>클로디</span></button>
+      <button id="skin_mina" class="skinChip" type="button"><img class="avt" src="assets/medieval/mina_spellblade.png" alt="미나"/><span>미나</span></button>
+      <button id="skin_byeol" class="skinChip" type="button"><img class="avt" src="assets/medieval/byeol_archmage.png" alt="별이"/><span>별이</span></button>
+      <button id="skin_seraph" class="skinChip" type="button"><img class="avt" src="assets/medieval/mob_fallen_seraph.png" alt="타락세라핌"/><span>타락세라핌</span></button>
+      <button id="skin_inquisitor" class="skinChip" type="button"><img class="avt" src="assets/medieval/boss_inquisitor.png" alt="심판관"/><span>심판관</span></button>
+      <button id="skin_archon" class="skinChip" type="button"><img class="avt" src="assets/medieval/boss_archon.png" alt="아르콘"/><span>아르콘</span></button>
+    </div>
+    <div class="botLbl">참전 포맷 <small>로이·클로디·미나·별이와 대결</small></div>
+    <div class="botTabs" id="botFmtRow">
+      <button id="botFmtFfa" class="botTab on" type="button">👥 4인 난투</button>
+      <button id="botFmt1v1" class="botTab" type="button">⚔️ 1:1</button>
+    </div>
+    <div class="botLbl" id="botFoeLbl">1:1 상대 <span></span></div>
+    <div class="botTabs" id="botFoeRow">
+      <button id="foe0" class="botTab on" type="button">🚀 로이</button>
+      <button id="foe1" class="botTab" type="button">🛡️ 클로디</button>
+      <button id="foe2" class="botTab" type="button">💥 미나</button>
+      <button id="foe3" class="botTab" type="button">⭐ 별이</button>
+    </div>
+    <div class="botLbl">참전 방식</div>
+    <div class="botTabs" id="botModeRow">
+      <button id="botModeJson" class="botTab on" type="button">📋 JSON 전략</button>
+      <button id="botModeJs" class="botTab" type="button">🧑‍💻 JS API</button>
+    </div>
+    <div id="botJsonPane">
+      <div class="botLbl">전략 JSON <small>값을 바꾸면 바로 반영</small></div>
+      <textarea id="botJson" class="botTa" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+      <div class="presetRow">
+        <button id="preset0" class="presetBtn" type="button">극단적<br>딸피 반사형</button>
+        <button id="preset1" class="presetBtn" type="button">페이크<br>암살형</button>
+        <button id="preset2" class="presetBtn" type="button">철벽<br>카운터형</button>
+      </div>
+      <div class="botLbl">AI 전략 생성 프롬프트 <small>길게 눌러 복사 → 챗GPT·클로드·제미나이</small></div>
+      <div class="codeBox" id="botPrompt"><b>복사해서 AI에게 붙여넣기</b><span id="botPromptTxt"></span></div>
+    </div>
+    <div id="botJsPane" class="hidden">
+      <div class="botLbl">JS 판단 코치 <small>함수 본문만 (매 틱 호출)</small></div>
+      <textarea id="botJsCode" class="botTa" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+      <div class="botLbl">개발자용 API <small>브라우저 콘솔에서도 등록 가능</small></div>
+      <div class="codeBox" id="botApiDoc"><b>window.BLACK_CROWN_BOT_API</b><span id="botApiTxt"></span></div>
+      <div class="botLbl">AI 전략 생성 프롬프트 <small>코드 짜달라고 시키기</small></div>
+      <div class="codeBox" id="botJsPrompt"><b>복사해서 AI에게 붙여넣기</b><span id="botJsPromptTxt"></span></div>
+    </div>
+    <div class="botMsg" id="botMsg"></div>
+    <button id="btnBotGo" class="btnBot" type="button">🥊 경기장 투입!</button>
+    <button id="btnBotBack" class="btnLine" type="button">← 편성으로 돌아가기</button>
   </section>
 
   <div id="pauseVeil"><b>일시정지</b><span>화면을 탭하면 이어서 싸운다</span></div>
@@ -977,7 +1089,8 @@ var IMG_SRC = {
   med_seraph:'assets/medieval/mob_fallen_seraph.png'
 };
 /* 중세 7종: AI 4인방 + 보스/몬스터 매핑 (이미지 미로드 시 기존 절차적 실루엣으로 폴백) */
-var AI_MED = { roy:'med_roy', claudy:'med_claudy', mina:'med_mina', byeol:'med_byeol' };
+var AI_MED = { roy:'med_roy', claudy:'med_claudy', mina:'med_mina', byeol:'med_byeol',
+  seraph:'med_seraph', inquisitor:'med_inquisitor', archon:'med_archon' };
 function medAvatar(key, dark, icon, name){
   var src = IMG_SRC[AI_MED[key]] || '';
   return '<img class="avt' + (dark ? ' avtDark' : '') + '" src="' + src + '" alt="' + (name || key) + '"/>' + (icon && !src ? icon : '');
@@ -1181,7 +1294,7 @@ function newRun(){
 function showScreen(id){
   var ids = ['titleScreen','gameScreen','cardScreen','clearScreen','defeatScreen',
              'arenaPickScreen','arenaScreen','arenaResultScreen',
-             'royalePickScreen','royaleScreen','royaleResultScreen','statsScreen'];
+             'royalePickScreen','royaleScreen','royaleResultScreen','statsScreen','botScreen'];
   for(var i=0;i<ids.length;i++){
     var el = $(ids[i]); if(!el) continue;
     if(ids[i] === id) el.classList.add('show'); else el.classList.remove('show');
@@ -2850,19 +2963,28 @@ var ROY_PAL = {
   roy:{ light:'#4a6a86', mid:'#1e2c3a', dark:'#070c11', rim:'#8fd0ff' },
   claudy:{ light:'#7a4b58', mid:'#381f29', dark:'#120a0e', rim:'#ffb3c1' },
   mina:{ light:'#7a6023', mid:'#3a2c0f', dark:'#140e04', rim:'#ffd166' },
-  byeol:{ light:'#574a78', mid:'#262038', dark:'#0c0a12', rim:'#c9b8ff' }
+  byeol:{ light:'#574a78', mid:'#262038', dark:'#0c0a12', rim:'#c9b8ff' },
+  seraph:{ light:'#7a4b6a', mid:'#3a1f33', dark:'#120a10', rim:'#ff9ad2' },
+  inquisitor:{ light:'#4a5a7a', mid:'#1f2638', dark:'#0a0e14', rim:'#cfe4ff' },
+  archon:{ light:'#7a5a23', mid:'#3a2a0f', dark:'#140e04', rim:'#ffb347' }
 };
 var ROY_PAL_DARK = {
   roy:{ light:'#6b2a3e', mid:'#2e1018', dark:'#0e0507', rim:'#ff4b60' },
   claudy:{ light:'#4a2a6b', mid:'#1e1030', dark:'#08040e', rim:'#a06bff' },
   mina:{ light:'#7a3a1e', mid:'#361608', dark:'#120603', rim:'#ff7a3d' },
-  byeol:{ light:'#2e4a5a', mid:'#12222c', dark:'#040a0e', rim:'#7fd6ff' }
+  byeol:{ light:'#2e4a5a', mid:'#12222c', dark:'#040a0e', rim:'#7fd6ff' },
+  seraph:{ light:'#5a2a4a', mid:'#2a1024', dark:'#0c0508', rim:'#ff6fb8' },
+  inquisitor:{ light:'#2a3a5a', mid:'#101a2a', dark:'#04060a', rim:'#9fc0ff' },
+  archon:{ light:'#5a3a13', mid:'#2a1a08', dark:'#0c0703', rim:'#ff9a2e' }
 };
 var ROY_CHAT = {
   roy:['타이밍 딱 잡았다','각도 정확해','한 번에 간다','이번엔 내 차례'],
   claudy:['방어솔 92% 유지','안정적으로 간다','계산 끝났어','침착하게'],
   mina:['1%까지 간다!','도파민 터진다!','이 맛이야','한 방에 보내줄게'],
-  byeol:['정적 0.4초…','박자 맞았다','조용히 끝내자','지금이야']
+  byeol:['정적 0.4초…','박자 맞았다','조용히 끝내자','지금이야'],
+  seraph:['타락은 자유야','날개를 접어라','심연에서 기다린다'],
+  inquisitor:['죄를 세겠다','판결은 정해졌다','가벼운 반사는 없다'],
+  archon:['무릎 꿇어라','교만은 죄다','이 몸이 곧 신이다']
 };
 var ROY_TAUNT = ['페이크 낙였다!','또 도박이네','됐 이번엔 못 막아','뒤 봐라','저건 못 막지'];
 /* HP 20% 이하 역전 도발 (캐릭터별 3종 이상) */
@@ -2870,7 +2992,10 @@ var ROY_DISS = {
   roy:    ['체력 몇 %였지? 이 정도면 반격이지', '계산대로야. 다음.', '이게 되? 돼. 로이식이지'],
   claudy: ['방어율 92% · 너는 8%', '침착하게 이겼다', '데이터가 먼저 웃고 있다'],
   mina:   ['승률 98%라며? 바닥 청소나 해 ㅋ', '도박은 이 맛이야!', '1%가 제일 무섭다며 ㅋㅋ', '한 방이면 충분해'],
-  byeol:  ['박자 한 번에 갈렸네', '0.4초 정적, 봤지?', '타이밍이 반 박자 빨랐어', '조용히 끝내자던가']
+  byeol:  ['박자 한 번에 갈렸네', '0.4초 정적, 봤지?', '타이밍이 반 박자 빨랐어', '조용히 끝내자던가'],
+  seraph: ['떨어진 날개로도 충분해', '심연에서 웃어라', '아직 타락 안 했어?'],
+  inquisitor: ['판결: 패배', '증거는 네 체력이다', '이 정도로 신을?'],
+  archon: ['신께 무릎 꿇어라', '교만의 끝은 여기다', '이겼다, 인간']
 };
 /* 관전 훈수 4버튼 + AI 반응 (비시드 코스메틱) */
 var ROY_CHEERS = ['미나 또 도박하네','거품 빠졌다 ㅋㅋ','제발 막아!','1,000배 가즈아!'];
@@ -2878,7 +3003,10 @@ var ROY_REPLIES = {
   roy:    ['ㅋㅋㅋ 지켜봐', '거품? 실력이지', '집중하자'],
   claudy: ['감상은 자유지만 결과는 다름', '기록은 숫자로 남습니다', '차분히 보세요'],
   mina:   ['도박 아니고 투자야 ㅋㅋ', '가즈아!!', '난 원래 미친 게 좋아'],
-  byeol:  ['조용히 보면 알게 돼', '박자 좀 봐 ㅋㅋ', '곧 끝나']
+  byeol:  ['조용히 보면 알게 돼', '박자 좀 봐 ㅋㅋ', '곧 끝나'],
+  seraph: ['날개 봤어? ㅋ', '타락한 게 아냐, 자유야', '응답한다'],
+  inquisitor: ['기록에 남기겠다', '정숙', '판결은 끝났다'],
+  archon: ['신께 고개 숙여라', '이 정도는 예상했다', '알겠다']
 };
 var ROY_FORMATS = [
   { key:'ffa', label:'4인 난투', sub:'최후의 1인' },
@@ -2898,7 +3026,9 @@ var R = {
   kc:null, kcCdUntil:0, kcBoomUntil:0, kcShakeUntil:0, kcLog:[], killcamOn:true,
   legend:null, legendLog:[], dissLog:[],
   cheerText:'', cheerCount:0, marqueeUntil:0, lastReply:null, _perf:0, _mqOn:false, _lgOn:false, _legendShown:'',
-  bet:null, betResult:null
+  bet:null, betResult:null,
+  /* 🤖 커스텀 봇 참전 */
+  botCfg:null, botMatch:false
 };
 var ROY_SETUP = { fmt:'ffa', pair:[0,1], pick:-1, bet:0 };
 var royCv = null, royCtx = null, RW = 360, RH = 400, RDPR = 1, royCells = [];
@@ -2934,8 +3064,10 @@ function royFighterInfo(cfgIdx, dark){
   return { name:cfg.name, icon:cfg.icon, tone:cfg.tone, key:key };
 }
 
-function royBuild(fmt, pair){
+function royBuild(fmt, pair, botCfg){
   var defs = royDefs(fmt, pair), out = [], i;
+  /* 봇 1:1 단판: AI 한 명만 남기고 봇이 반대편에 선다 */
+  if(botCfg && botCfg.active && fmt === '1v1') defs = defs.slice(0, 1);
   for(i=0;i<defs.length;i++){
     var d = defs[i];
     var info = royFighterInfo(d.c, !!d.d);
@@ -2954,6 +3086,10 @@ function royBuild(fmt, pair){
       stat:{ dealt:0, taken:0, maxReflect:0, reflects:0, kills:0, justs:0, feints:0, blocks:0, justStreak:0, taunts:0 }
     });
   }
+  /* 🤖 외부 AI 봇 참전: 4인 난투는 5번째 선수, 1:1은 반대편 선수로 들어간다 */
+  if(botCfg && botCfg.active){
+    out.push(royBotFighter(botCfg, out.length, (fmt === 'ffa') ? out.length : 1));
+  }
   royPlace(out, fmt);
   return out;
 }
@@ -2969,7 +3105,9 @@ function royPlace(list, fmt){
   var a = [], b = [], i;
   for(i=0;i<list.length;i++){ if(list[i].team === 0) a.push(list[i]); else b.push(list[i]); }
   if(fmt === 'ffa'){
-    var pos = [[0.30,0.48],[0.70,0.48],[0.30,0.80],[0.70,0.80]];
+    var pos = (list.length > 4)
+      ? [[0.50,0.38],[0.26,0.53],[0.74,0.53],[0.28,0.82],[0.72,0.82]]
+      : [[0.30,0.48],[0.70,0.48],[0.30,0.80],[0.70,0.80]];
     for(i=0;i<list.length;i++){ list[i].homeX = pos[i][0]; list[i].homeY = pos[i][1]; }
   } else if(fmt === '1v1'){
     list[0].homeX = 0.30; list[0].homeY = 0.64;
@@ -2980,7 +3118,7 @@ function royPlace(list, fmt){
   for(i=0;i<list.length;i++){ list[i].x = list[i].homeX; list[i].y = list[i].homeY; }
 }
 
-function royStart(fmt, pair, pick, seed, isReplay, betAmt){
+function royStart(fmt, pair, pick, seed, isReplay, betAmt, botCfg){
   var s = (typeof seed === 'number' && seed > 0) ? seed : (Math.floor(Math.random()*900000) + 100000);
   cancelPendingBet();
   R.seed = s;
@@ -2991,6 +3129,8 @@ function royStart(fmt, pair, pick, seed, isReplay, betAmt){
   R.pair = pair || [0,1];
   R.pick = (typeof pick === 'number') ? pick : -1;
   R.replay = !!isReplay;
+  R.botCfg = (botCfg && botCfg.active) ? botCfg : null;
+  R.botMatch = !!R.botCfg;
   R.t = 0; R.acc = 0; R.fx = []; R.elim = []; R.blast = null;
   R.freezeUntil = 0; R.invertRealUntil = 0; R.nextChat = 1400;
   R.over = false; R.winnerTeam = -1; R.winner = null;
@@ -3012,7 +3152,7 @@ function royStart(fmt, pair, pick, seed, isReplay, betAmt){
     }
   }
   R.paused = false; R.speed = isReplay ? 1 : 2; R.active = true;
-  R.fighters = royBuild(R.fmt, R.pair);
+  R.fighters = royBuild(R.fmt, R.pair, R.botCfg);
   if(R.bet && !R.fighters[R.bet.pickId]){
     setCoins(getCoins() + R.bet.amount);
     R.bet = null; lsSet(COIN_LS.bet, '');
@@ -3214,10 +3354,11 @@ function royReact(d, atk){
   if(R.rng() > chance) return;
   royGuardNow(d, atk);
 }
-function royGuardNow(d, atk){
+function royGuardNow(d, atk, boost){
   var jr = d.traits.justRate;
   if(d.awakened && d.gauge >= 100) jr = Math.min(0.96, jr + 0.12);
   if(d.hp < d.maxHp*0.3) jr = Math.min(0.96, jr + 0.05);
+  if(boost) jr = Math.min(0.96, jr + 0.06);
   var err = 0;
   if(R.rng() >= jr) err = (R.rng() < 0.5) ? -(115 + R.rng()*150) : (115 + R.rng()*170);
   d.mode = 'guard';
@@ -3233,6 +3374,7 @@ function royAct(f){
   if(f.mode !== 'idle' || !f.alive) return;
   var enemies = royEnemies(f);
   if(!enemies.length) return;
+  if(f.bot){ royBotAct(f, enemies); return; }
   var tr = f.traits, r = R.rng();
   var bait = f.awakened && f.gauge >= 100;
   var threat = royThreat(f);
@@ -3786,14 +3928,13 @@ function buildRoyBoard(){
   if(!board) return;
   board.innerHTML = '';
   royCells = [];
-  var cols = (R.fmt === 'ffa') ? R.fighters.length : 2, i;
+  var cols = (R.fmt === 'ffa') ? (R.fighters.length > 4 ? 3 : R.fighters.length) : 2, i;
   for(i=0;i<R.fighters.length;i++){
     var c = 0;
     for(var k=0;k<R.fighters.length;k++) if(R.fighters[k].team === R.fighters[i].team) c++;
     if(c > cols) cols = c;
   }
-  board.style.gridTemplateColumns = 'repeat(' + cols + ', minmax(0,1fr))';
-  for(i=0;i<R.fighters.length;i++){
+  board.style.gridTemplateColumns = 'repeat(' + cols + ', minmax(0,1fr))';  for(i=0;i<R.fighters.length;i++){
     var f = R.fighters[i];
     var cell = document.createElement('div');
     cell.className = 'rcell' + (R.fmt === 'ffa' ? '' : (f.team === 0 ? ' blue' : ' red'));
@@ -3829,8 +3970,9 @@ function updateRoyHud(){
   var info = $('roInfo');
   if(info){
     var fmt = royFormatByKey(R.fmt);
+    var label = R.botMatch ? ((R.fmt === 'ffa') ? '🤖 봇 참전 난투' : '🤖 봇 1:1') : fmt.label;
     var mm = Math.floor(R.t / 60000), ss = Math.floor((R.t % 60000) / 1000);
-    info.textContent = fmt.label + ' · 생존 ' + alive + ' · ' + mm + ':' + (ss < 10 ? '0' : '') + ss;
+    info.textContent = label + ' · 생존 ' + alive + ' · ' + mm + ':' + (ss < 10 ? '0' : '') + ss;
   }
   var pk = $('roPickTxt');
   if(pk && R.pick >= 0 && R.fighters[R.pick]){
@@ -3933,7 +4075,7 @@ function royShowResult(){
   var runs = Number(lsGet(ROY_LS.runs, '0')) || 0;
   var hit = false;
   if(R.pick >= 0 && R.fighters[R.pick]) hit = royIsWinner(R.fighters[R.pick]);
-  if(!R.replay){
+  if(!R.replay && !R.botMatch){
     lsSet(ROY_LS.runs, runs + 1);
     if(mvp){
       var mk = ROY_LS[mvp.key];
@@ -3992,14 +4134,21 @@ function royShowResult(){
   var list = $('roList'); if(list) list.innerHTML = html;
   var sb = $('roSeedBox');
   if(sb){
-    var code = roySeedCode(R.fmt, R.pair, R.seed);
-    sb.innerHTML = '<b>시드 코드 · SEED CODE</b>' + code + '<small>길게 눌러 복사 → 편성 화면에서 같은 명승부 재생</small>';
-    sb.setAttribute('data-code', code);
+    if(R.botMatch){
+      sb.innerHTML = '<b>🤖 커스텀 봇 참전</b>' + R.botCfg.name + '<small>내가 넣은 봇이 실제로 싸운 경기 · 시드 재생 대상 아님</small>';
+      sb.setAttribute('data-code', '');
+    } else {
+      var code = roySeedCode(R.fmt, R.pair, R.seed);
+      sb.innerHTML = '<b>시드 코드 · SEED CODE</b>' + code + '<small>길게 눌러 복사 → 편성 화면에서 같은 명승부 재생</small>';
+      sb.setAttribute('data-code', code);
+    }
   }
   var bn = $('roBetNote');
   if(bn){
     var coins = getCoins();
-    if(R.betResult){
+    if(R.botMatch){
+      bn.textContent = '🤖 ' + R.botCfg.name + ' 참전 경기 · 승률 보드·베팅 미반영';
+    } else if(R.betResult){
       var br = R.betResult;
       bn.innerHTML = '🪙 베팅 ' + fmt(br.amount) + ' (배당 ×' + br.odds + ') → ' +
         (br.hit ? '<span class="rsHit">🎯 적중! +' + fmt(br.payout) + '</span>' : '<span class="rsMiss">아쉽! 0</span>') +
@@ -4067,6 +4216,7 @@ function royOpenPick(){
   buildRoyTabs();
   roySetupBuild();
   refreshBetUi();
+  botRefreshBadge();
   var sm = $('seedMsg'); if(sm) sm.textContent = '';
   showScreen('royalePickScreen');
 }
@@ -4188,7 +4338,463 @@ function royToTitle(){
   toTitle();
 }
 function royReplayMatch(){
-  royStart(R.fmt, R.pair, R.pick, R.seed, true);
+  royStart(R.fmt, R.pair, R.pick, R.seed, true, 0, R.botCfg);
+}
+
+/* ════════════════ 🤖 외부 AI 봇 참전 (Bot Arena SDK) ════════════════
+   - 서버 0원·정적 웹: 모든 판단은 브라우저 안에서만 돈다.
+   - 참전 방식 1) JSON 전략 2) window.BLACK_CROWN_BOT_API.register(name, fn)
+   - 봇 코드가 예외를 던져도 게임은 멈추지 않는다(guard/idle 폴백). */
+var BOT_LS = { name:'bc_bot_name', skin:'bc_bot_skin', fmt:'bc_bot_fmt', mode:'bc_bot_mode' };
+var BOT_ACTIONS = ['light','heavy','fake','guard','reflect','idle'];
+var BOT_SKINS = [
+  { key:'roy',        label:'로이',      icon:'🚀', tone:'#8fd0ff' },
+  { key:'claudy',     label:'클로디',    icon:'🛡️', tone:'#ffb3c1' },
+  { key:'mina',       label:'미나',      icon:'💥', tone:'#ffd166' },
+  { key:'byeol',      label:'별이',      icon:'⭐', tone:'#c9b8ff' },
+  { key:'seraph',     label:'타락세라핌', icon:'🪶', tone:'#ff9ad2' },
+  { key:'inquisitor', label:'심판관',    icon:'⚖️', tone:'#cfe4ff' },
+  { key:'archon',     label:'아르콘',    icon:'👑', tone:'#ffb347' }
+];
+var BOT_DEFAULT_JSON = '{"guardRate": 0.75, "justRate": 0.72, "fakeRate": 0.25, "heavyRate": 0.35, "awakenHp": 0.18, "taunts": ["내 AI가 이김 ㅋ"]}';
+var BOT_DEFAULT_JS = [
+  "// 매 결정 틱마다 호출되는 함수의 '본문'만 붙여넣으세요.",
+  "if (selfState.hpPct < 25) return 'guard';",
+  "if (selfState.awakened && selfState.gauge >= 100) return 'reflect';",
+  "return (selfState.gauge > 60) ? 'heavy' : 'light';"
+].join('\n');
+var BOT_PRESETS = [
+  { id:'glass', label:'극단적 딸피 반사형',
+    json:{ guardRate:0.52, justRate:0.92, fakeRate:0.10, heavyRate:0.22, awakenHp:0.45,
+           taunts:['일부러 맞았어 ㅋ','1%까지 간다','여기서부터야'] } },
+  { id:'assassin', label:'페이크 암살형',
+    json:{ guardRate:0.30, justRate:0.74, fakeRate:0.46, heavyRate:0.64, awakenHp:0.16,
+           taunts:['페이크 낙였다!','뒤 봐라','한 번에 간다'] } },
+  { id:'wall', label:'철벽 카운터형',
+    json:{ guardRate:0.84, justRate:0.94, fakeRate:0.08, heavyRate:0.20, awakenHp:0.12,
+           taunts:['못 뚫지','받아쳐 준다','방어율 94%'] } }
+];
+var BOT_PROMPT_JSON = [
+  '너는 《BLACK CROWN》 아레나에 투입될 AI 봇의 전략을 설계하는 사람이다.',
+  '아래 스키마의 JSON 한 덩어리만, 설명이나 코드블록 없이 출력해라.',
+  '',
+  '{"guardRate":0.75,"justRate":0.72,"fakeRate":0.25,"heavyRate":0.35,"awakenHp":0.18,"taunts":["내 AI가 이김 ㅋ"]}',
+  '',
+  '[필드]',
+  'guardRate 0~1 : 상대 공격이 날아올 때 가드 자세를 잡는 확률',
+  'justRate 0~1 : 가드 타이밍을 저스트(정확히)로 맞출 확률 — 높을수록 1,000배 반사 성공',
+  'fakeRate 0~1 : 페이크(공격 취소 후 강타) 비율',
+  'heavyRate 0~1 : 강타 비율 (나머지는 약타)',
+  'awakenHp 0.02~0.6 : 이 체력 비율 이하에서 각성·반사 모드로 전환',
+  'taunts : 도발 대사 1~4개 (한국어, 24자 이내)',
+  '',
+  '[규칙]',
+  '- 내 봇은 로이·클로디·미나·별이 4인과 4인 난투 또는 1:1로 싸운다.',
+  '- 체력 15% 이하 + 게이지 100이면 각성. 각성 중 저스트 반사에 성공하면 0.4초 정적 후 광역 1,000배 반사가 터진다.',
+  '- 먼저 때리는 버튼은 없다. 맞아야 이긴다. 가드 위주로 버티다 한 방을 노리는 전략이 강하다.',
+  '- 오직 JSON만 출력해라.'
+].join('\n');
+var BOT_PROMPT_JS = [
+  '너는 《BLACK CROWN》 아레나에 투입될 AI 봇을 짜는 개발자다.',
+  '아래 API로 매 결정 틱마다 호출되는 함수의 "본문"만 출력해라. 설명 없이 코드만.',
+  '',
+  'function bot(selfState, enemies, arenaState){',
+  '  // { 여기에 너의 본문 }',
+  '}',
+  '',
+  "[반환값] 'light' | 'heavy' | 'fake' | 'guard' | 'reflect' | 'idle'",
+  '[입력]',
+  'selfState = { name, key, hpPct, gauge, awakened, mode, justs, kills, dealt, taken }',
+  'enemies  = [{ name, key, hpPct, gauge, awakened, mode, dist, threat }]',
+  'arenaState = { t, alive, fighters, format, seed }',
+  '',
+  '[규칙]',
+  "- 'reflect'는 각성 + 게이지 100일 때 쓰는 반사 태세. 저스트로 받아내면 1,000배 광역 반사.",
+  '- 예외를 던져도 게임은 멈추지 않는다(자동 guard/idle 폴백). 그래도 먼저 if로 막아라.',
+  '- 무한 루프 금지. 3ms 안에 끝나는 가벼운 판단만.'
+].join('\n');
+var BOT_API_DOC = [
+  "window.BLACK_CROWN_BOT_API.register('내 GPT 봇', function(selfState, enemies, arenaState){",
+  "  if (selfState.hpPct < 25) return 'guard';",
+  "  return 'heavy';",
+  '});',
+  "// → { ok:true, name:'내 GPT 봇' }",
+  "// 반환: 'light' | 'heavy' | 'fake' | 'guard' | 'reflect' | 'idle'",
+  '// 콘솔에서 등록한 봇은 [경기장 투입!] 때 그 봇으로 출전한다.',
+  "window.BLACK_CROWN_BOT_API.list()   // ['내 GPT 봇']",
+  'window.BLACK_CROWN_BOT_API.stats()  // 판단 횟수 · 오류 횟수'
+].join('\n');
+var BOT_SEL = { name:'', skin:'roy', fmt:'ffa', mode:'json', foe:0, msg:'' };
+var BOT_API = { version:'1.0.0', ACTIONS:BOT_ACTIONS, bots:[], seq:0, decisions:0, errors:0, invalid:0, log:[] };
+function royBotLog(s){ if(BOT_API.log.length < 40) BOT_API.log.push(String(s)); }
+
+/* ── 스킨·전략 정규화 ── */
+function botSkinOf(key){
+  for(var i=0;i<BOT_SKINS.length;i++) if(BOT_SKINS[i].key === key) return BOT_SKINS[i];
+  return BOT_SKINS[0];
+}
+function botNum(v, d, lo, hi){
+  var n = Number(v);
+  if(!isFinite(n)) return d;
+  return clamp(n, lo, hi);
+}
+function botNormStrategy(raw){
+  var s = (raw && typeof raw === 'object') ? raw : {};
+  var out = {
+    guardRate: botNum(s.guardRate, 0.60, 0, 1),
+    justRate:  botNum(s.justRate, 0.70, 0, 1),
+    fakeRate:  botNum(s.fakeRate, 0.20, 0, 1),
+    heavyRate: botNum(s.heavyRate, 0.35, 0, 1),
+    awakenHp:  botNum(s.awakenHp, 0.18, 0.02, 0.6),
+    taunts: []
+  };
+  var ta = s.taunts;
+  if(Object.prototype.toString.call(ta) === '[object Array]'){
+    for(var i=0;i<ta.length && out.taunts.length<4;i++){
+      var t = String(ta[i] == null ? '' : ta[i]).trim();
+      if(t) out.taunts.push(t.slice(0, 24));
+    }
+  }
+  return out;
+}
+function botParseJson(text){
+  var raw = String(text == null ? '' : text).trim();
+  if(!raw) return { ok:false, error:'전략 JSON이 비어 있어요' };
+  var obj = null;
+  try{ obj = JSON.parse(raw); }
+  catch(e){ return { ok:false, error:'JSON 문법 오류: ' + ((e && e.message) ? e.message : 'parse error') }; }
+  if(!obj || typeof obj !== 'object' || Object.prototype.toString.call(obj) === '[object Array]'){
+    return { ok:false, error:'JSON은 { } 객체여야 해요 (예: {"guardRate":0.75})' };
+  }
+  return { ok:true, strategy:botNormStrategy(obj), raw:raw };
+}
+function botJsAllowed(){
+  try{ var f = new Function('return 1;'); return f() === 1; }
+  catch(e){ return false; }
+}
+function botCompileJs(code){
+  var src = String(code == null ? '' : code).trim();
+  if(!src) return { ok:false, error:'JS 코드가 비어 있어요' };
+  if(!botJsAllowed()) return { ok:false, error:'이 환경에서는 JS 코드 실행이 막혀 있어요 — JSON 전략을 쓰세요' };
+  var fn = null;
+  try{ fn = new Function('selfState', 'enemies', 'arenaState', src); }
+  catch(e){ return { ok:false, error:'JS 문법 오류: ' + ((e && e.message) ? e.message : 'syntax error') }; }
+  if(typeof fn !== 'function') return { ok:false, error:'JS 함수를 만들지 못했어요' };
+  try{ fn({ name:'test', hpPct:100, gauge:0, awakened:false, mode:'idle' }, [], { t:0, alive:4, fighters:4, format:'ffa', seed:0 }); }
+  catch(e){ /* 실행 중 오류는 경기 중 guard/idle 폴백으로 처리한다 */ }
+  return { ok:true, fn:fn };
+}
+function botFind(name){
+  var nm = String(name == null ? '' : name).trim();
+  for(var i=0;i<BOT_API.bots.length;i++) if(BOT_API.bots[i].name === nm) return BOT_API.bots[i];
+  return null;
+}
+
+/* ── 폼 → 봇 설정 ── */
+function botNameNow(){
+  var ni = $('botName');
+  var v = String((ni && ni.value) || '').trim().slice(0, 14);
+  return v || '내 AI 봇';
+}
+function botResolve(){
+  var name = botNameNow();
+  var cfg = { active:false, name:name, skin:botSkinOf(BOT_SEL.skin).key, mode:BOT_SEL.mode,
+              strategy:null, fn:null, source:'', decisions:0, errors:0, invalid:0, lastAction:'', log:[], actions:{} };
+  if(BOT_SEL.mode === 'js'){
+    var reg = botFind(name);
+    if(reg){ cfg.fn = reg.fn; cfg.source = 'api'; return { ok:true, cfg:cfg }; }
+    var comp = botCompileJs(($('botJsCode') || {}).value);
+    if(!comp.ok) return { ok:false, error:comp.error };
+    cfg.fn = comp.fn; cfg.source = 'code';
+    return { ok:true, cfg:cfg };
+  }
+  var p = botParseJson(($('botJson') || {}).value);
+  if(!p.ok) return { ok:false, error:p.error };
+  cfg.strategy = p.strategy;
+  cfg.source = 'json';
+  return { ok:true, cfg:cfg };
+}
+function botMsg(text, good){
+  BOT_SEL.msg = text || '';
+  var el = $('botMsg');
+  if(el){
+    el.textContent = BOT_SEL.msg;
+    if(good) el.classList.add('ok'); else el.classList.remove('ok');
+  }
+  return BOT_SEL.msg;
+}
+function botSaveSel(){
+  lsSet(BOT_LS.name, BOT_SEL.name || '');
+  lsSet(BOT_LS.skin, BOT_SEL.skin || 'roy');
+  lsSet(BOT_LS.fmt, BOT_SEL.fmt || 'ffa');
+  lsSet(BOT_LS.mode, BOT_SEL.mode || 'json');
+}
+function botOn(id, on){ var el = $(id); if(!el) return; if(on) el.classList.add('on'); else el.classList.remove('on'); }
+function botShow(id, on){ var el = $(id); if(!el) return; if(on) el.classList.remove('hidden'); else el.classList.add('hidden'); }
+function botRefreshBadge(){
+  var el = $('botBadge');
+  if(!el) return '';
+  var skin = botSkinOf(BOT_SEL.skin);
+  var mode = (BOT_SEL.mode === 'js') ? 'JS API' : 'JSON 전략';
+  el.textContent = '🤖 ' + botNameNow() + ' · ' + skin.label + ' 외형 · ' + mode + ' 준비됨';
+  return el.textContent;
+}
+function buildBotUi(){
+  var i;
+  for(i=0;i<BOT_SKINS.length;i++) botOn('skin_' + BOT_SKINS[i].key, BOT_SKINS[i].key === BOT_SEL.skin);
+  botOn('botFmtFfa', BOT_SEL.fmt !== '1v1');
+  botOn('botFmt1v1', BOT_SEL.fmt === '1v1');
+  botOn('botModeJson', BOT_SEL.mode !== 'js');
+  botOn('botModeJs', BOT_SEL.mode === 'js');
+  botShow('botFoeLbl', BOT_SEL.fmt === '1v1');
+  botShow('botFoeRow', BOT_SEL.fmt === '1v1');
+  botShow('botJsonPane', BOT_SEL.mode !== 'js');
+  botShow('botJsPane', BOT_SEL.mode === 'js');
+  for(i=0;i<4;i++) botOn('foe' + i, (BOT_SEL.foe | 0) === i);
+  return true;
+}
+function botOpen(){
+  R.active = false;
+  if(ROY_SETUP.fmt === '1v1') BOT_SEL.fmt = '1v1';
+  buildBotUi();
+  botMsg('');
+  showScreen('botScreen');
+  return 'botScreen';
+}
+function botBack(){ royOpenPick(); }
+function botApplyPreset(i){
+  var p = BOT_PRESETS[i];
+  if(!p) return null;
+  var ta = $('botJson');
+  if(ta) ta.value = JSON.stringify(p.json);
+  BOT_SEL.mode = 'json';
+  buildBotUi();
+  botMsg('프리셋 적용 · ' + p.label, true);
+  return p.json;
+}
+function royStartBot(fmt, seed){
+  var res = botResolve();
+  if(!res.ok){ botMsg(res.error); return res; }
+  var cfg = res.cfg;
+  cfg.active = true;
+  var f = (fmt || BOT_SEL.fmt || 'ffa');
+  f = (f === '1v1') ? '1v1' : 'ffa';
+  BOT_SEL.fmt = f;
+  BOT_SEL.name = cfg.name;
+  botSaveSel();
+  var foe = BOT_SEL.foe | 0;
+  if(foe < 0 || foe > 3) foe = 0;
+  var pair = (f === '1v1') ? [foe, (foe + 1) % 4] : [0, 1];
+  royStart(f, pair, -1, (typeof seed === 'number' ? seed : 0), false, 0, cfg);
+  botMsg('🥊 ' + cfg.name + ' 투입! ' + ((f === '1v1') ? ('1:1 vs ' + AI_CFG[foe].name) : '4인 난투(봇 포함 5인전)'), true);
+  return { ok:true, cfg:cfg, fmt:f, pair:pair };
+}
+
+/* ── 봇 파이터 · 상태 · 판단 ── */
+function royBotFighter(cfg, id, team){
+  var skin = botSkinOf(cfg.skin);
+  var s = cfg.strategy || botNormStrategy({});
+  return {
+    id:id, cfgIdx:-1, team:team, dark:false, key:skin.key, bot:true, botCfg:cfg,
+    name:cfg.name, icon:skin.icon, tone:skin.tone,
+    hp:2000, maxHp:2000, gauge:0, pain:0,
+    x:0.5, y:0.6, homeX:0.5, homeY:0.6, facing:(team === 0) ? 1 : -1,
+    mode:'idle', nextActAt:0, staggerUntil:0, guardAt:0, guardUntil:0, guardFor:null, guardCd:0,
+    atk:null, alive:true, awakened:false, awakenUsed:false,
+    hitFlash:0, bubble:'', bubbleUntil:0, followHeavy:false,
+    variant:(id + 2) % 8, seed:R.rng()*10,
+    traits:{ aggr:0.8, justRate:s.justRate, feintRate:s.fakeRate, heavyRate:s.heavyRate, guardRate:s.guardRate, gamble:0.5 },
+    stat:{ dealt:0, taken:0, maxReflect:0, reflects:0, kills:0, justs:0, feints:0, blocks:0, justStreak:0, taunts:0 }
+  };
+}
+function royBotState(f, list){
+  var enemies = [], i, alive = 0;
+  for(i=0;i<R.fighters.length;i++) if(R.fighters[i].alive) alive++;
+  for(i=0;i<list.length;i++){
+    var o = list[i];
+    var dx = o.x - f.x, dy = o.y - f.y;
+    enemies.push({
+      id:o.id, name:o.name, key:o.key, team:o.team,
+      hpPct:Math.round(clamp(o.hp / o.maxHp, 0, 1) * 100),
+      gauge:Math.round(o.gauge), awakened:!!o.awakened, mode:o.mode,
+      dist:Math.round(Math.sqrt(dx*dx + dy*dy) * 1000) / 1000,
+      threat:!!(o.atk && !o.atk.done && !o.atk.canceled && o.atk.target === f)
+    });
+  }
+  var selfState = {
+    name:f.name, key:f.key, team:f.team,
+    hp:Math.round(f.hp), maxHp:f.maxHp,
+    hpPct:Math.round(clamp(f.hp / f.maxHp, 0, 1) * 100),
+    gauge:Math.round(f.gauge), awakened:!!f.awakened, mode:f.mode,
+    justs:f.stat.justs, kills:f.stat.kills, dealt:f.stat.dealt, taken:f.stat.taken,
+    guarding:(f.mode === 'guard')
+  };
+  var arena = { t:Math.round(R.t), alive:alive, fighters:R.fighters.length, format:R.fmt, seed:R.seed };
+  return { selfState:selfState, enemies:enemies, arena:arena };
+}
+/* JSON 전략 → 행동 (난수는 시드 RNG만 써서 같은 시드면 같은 경기) */
+function royBotJsonAction(f){
+  var s = (f.botCfg && f.botCfg.strategy) ? f.botCfg.strategy : botNormStrategy({});
+  var hpPct = clamp(f.hp / f.maxHp, 0, 1);
+  var threat = royThreat(f);
+  if(f.awakened && f.gauge >= 100) return 'reflect';
+  if(threat && R.rng() < s.guardRate) return 'guard';
+  var r = R.rng();
+  if(hpPct <= s.awakenHp) return (r < 0.5) ? 'heavy' : ((r < 0.78) ? 'fake' : 'light');
+  if(r < s.fakeRate) return 'fake';
+  if(r < s.fakeRate + s.heavyRate) return 'heavy';
+  return 'light';
+}
+function royBotDecide(f, list){
+  var pack = royBotState(f, list);
+  var cfg = f.botCfg;
+  var out = null, err = null, threw = false;
+  try{
+    if(cfg && typeof cfg.fn === 'function') out = cfg.fn(pack.selfState, pack.enemies, pack.arena);
+    else out = royBotJsonAction(f);
+  }catch(e){
+    threw = true;
+    err = (e && e.message) ? e.message : String(e);
+  }
+  BOT_API.decisions++;
+  if(cfg) cfg.decisions = (cfg.decisions || 0) + 1;
+  var act = (typeof out === 'string') ? out.trim().toLowerCase() : '';
+  if(threw){
+    BOT_API.errors++;
+    if(cfg){ cfg.errors = (cfg.errors || 0) + 1; if(cfg.log.length < 20) cfg.log.push('⚠ ' + err); }
+    royBotLog('boom:' + err);
+    act = (f.hp < f.maxHp * 0.3) ? 'guard' : 'idle';
+  } else if(BOT_ACTIONS.indexOf(act) < 0){
+    BOT_API.invalid++;
+    if(cfg) cfg.invalid = (cfg.invalid || 0) + 1;
+    act = 'idle';
+  }
+  if(cfg){ cfg.lastAction = act; cfg.actions = cfg.actions || {}; cfg.actions[act] = (cfg.actions[act] || 0) + 1; }
+  return act;
+}
+function royBotGuard(f){
+  var threat = royThreat(f);
+  if(threat){ royGuardNow(f, threat); return 'guard'; }
+  f.mode = 'guard';
+  f.guardAt = R.t + 40; f.guardUntil = R.t + 360;
+  f.nextActAt = R.t + 380;
+  return 'guard';
+}
+function royBotReflect(f){
+  if(f.awakened && f.gauge >= 100 && !R.blast){
+    var threat = royThreat(f);
+    if(threat){ royGuardNow(f, threat, true); }
+    else { f.mode = 'guard'; f.guardAt = R.t + 40; f.guardUntil = R.t + 420; f.nextActAt = R.t + 440; }
+    roySay(f, '반사 태세', 700);
+    return 'reflect';
+  }
+  return royBotGuard(f);
+}
+function royBotAct(f, list){
+  var act = royBotDecide(f, list);
+  var cfg = f.botCfg;
+  if(cfg && cfg.strategy && cfg.strategy.taunts.length && f.hp <= f.maxHp * 0.2 && cr(0,1) < 0.22){
+    var pool = cfg.strategy.taunts;
+    var idx = Math.floor(cr(0, pool.length)) % pool.length;
+    roySay(f, pool[idx], 1500);
+    f.stat.taunts = (f.stat.taunts || 0) + 1;
+  }
+  if(act === 'guard'){ royBotGuard(f); return; }
+  if(act === 'reflect'){ royBotReflect(f); return; }
+  if(act === 'idle'){ f.nextActAt = R.t + 200 + rr(0, 160); return; }
+  var tgt = royPickTarget(f, list);
+  if(!tgt){ f.nextActAt = R.t + 200; return; }
+  royAttack(f, (act === 'heavy') ? 'heavy' : ((act === 'fake') ? 'feint' : 'light'), tgt);
+}
+
+/* ── 개발자용 공개 API ── */
+window.BLACK_CROWN_BOT_API = {
+  version: BOT_API.version,
+  ACTIONS: BOT_ACTIONS,
+  register: function(name, fn){
+    var nm = String(name == null ? '' : name).trim().slice(0, 14) || 'AI 봇';
+    if(typeof fn !== 'function') return { ok:false, error:'register(name, fn): fn은 함수여야 해요' };
+    var found = botFind(nm);
+    if(found) found.fn = fn;
+    else { found = { id: ++BOT_API.seq, name:nm, fn:fn }; BOT_API.bots.push(found); }
+    BOT_SEL.mode = 'js';
+    BOT_SEL.name = nm;
+    var ni = $('botName'); if(ni) ni.value = nm;
+    buildBotUi();
+    botRefreshBadge();
+    return { ok:true, name:nm, id:found.id, count:BOT_API.bots.length };
+  },
+  unregister: function(name){
+    var nm = String(name == null ? '' : name).trim();
+    for(var i=0;i<BOT_API.bots.length;i++){
+      if(BOT_API.bots[i].name === nm){
+        BOT_API.bots.splice(i, 1);
+        botRefreshBadge();
+        return { ok:true, name:nm, count:BOT_API.bots.length };
+      }
+    }
+    return { ok:false, error:'등록된 봇이 없어요: ' + nm };
+  },
+  list: function(){
+    var a = [];
+    for(var i=0;i<BOT_API.bots.length;i++) a.push(BOT_API.bots[i].name);
+    return a;
+  },
+  use: function(name){
+    var b = botFind(name);
+    if(!b) return { ok:false, error:'등록된 봇이 없어요: ' + String(name) };
+    BOT_SEL.mode = 'js'; BOT_SEL.name = b.name;
+    var ni = $('botName'); if(ni) ni.value = b.name;
+    buildBotUi(); botRefreshBadge();
+    return { ok:true, name:b.name };
+  },
+  stats: function(){
+    return { version:BOT_API.version, bots:BOT_API.bots.length, decisions:BOT_API.decisions,
+             errors:BOT_API.errors, invalid:BOT_API.invalid };
+  }
+};
+
+/* ── 부팅 · 이벤트 연결 ── */
+function botInit(){
+  BOT_SEL.name = String(lsGet(BOT_LS.name, '') || '');
+  BOT_SEL.skin = botSkinOf(String(lsGet(BOT_LS.skin, 'roy') || 'roy')).key;
+  BOT_SEL.mode = (lsGet(BOT_LS.mode, 'json') === 'js') ? 'js' : 'json';
+  BOT_SEL.fmt = (lsGet(BOT_LS.fmt, 'ffa') === '1v1') ? '1v1' : 'ffa';
+  var ta = $('botJson'); if(ta && !ta.value) ta.value = BOT_DEFAULT_JSON;
+  var tc = $('botJsCode'); if(tc && !tc.value) tc.value = BOT_DEFAULT_JS;
+  var ni = $('botName'); if(ni && !ni.value) ni.value = BOT_SEL.name;
+  var pt = $('botPromptTxt'); if(pt) pt.textContent = BOT_PROMPT_JSON;
+  var jt = $('botJsPromptTxt'); if(jt) jt.textContent = BOT_PROMPT_JS;
+  var at = $('botApiTxt'); if(at) at.textContent = BOT_API_DOC;
+  var i;
+  for(i=0;i<BOT_SKINS.length;i++){
+    (function(key){
+      var el = $('skin_' + key);
+      if(el) el.addEventListener('click', function(){ BOT_SEL.skin = key; buildBotUi(); botRefreshBadge(); });
+    })(BOT_SKINS[i].key);
+  }
+  if($('botFmtFfa')) $('botFmtFfa').addEventListener('click', function(){ BOT_SEL.fmt = 'ffa'; buildBotUi(); });
+  if($('botFmt1v1')) $('botFmt1v1').addEventListener('click', function(){ BOT_SEL.fmt = '1v1'; buildBotUi(); });
+  if($('botModeJson')) $('botModeJson').addEventListener('click', function(){ BOT_SEL.mode = 'json'; buildBotUi(); botMsg(''); });
+  if($('botModeJs')) $('botModeJs').addEventListener('click', function(){ BOT_SEL.mode = 'js'; buildBotUi(); botMsg(''); });
+  for(i=0;i<4;i++){
+    (function(idx){
+      var el = $('foe' + idx);
+      if(el) el.addEventListener('click', function(){ BOT_SEL.foe = idx; buildBotUi(); });
+    })(i);
+  }
+  for(i=0;i<BOT_PRESETS.length;i++){
+    (function(idx){
+      var el = $('preset' + idx);
+      if(el) el.addEventListener('click', function(){ botApplyPreset(idx); });
+    })(i);
+  }
+  if($('btnBotGo')) $('btnBotGo').addEventListener('click', function(){ AudioSys.init(); royStartBot(BOT_SEL.fmt); });
+  if($('btnBotBack')) $('btnBotBack').addEventListener('click', function(){ botBack(); });
+  if($('btnBotPanel')) $('btnBotPanel').addEventListener('click', function(){ AudioSys.init(); botOpen(); });
+  buildBotUi();
+  botRefreshBadge();
+  return true;
 }
 
 /* ════════════════ boot & events ════════════════ */
@@ -4260,9 +4866,9 @@ function boot(){
     if(R.paused) $('roPause').classList.add('off'); else $('roPause').classList.remove('off');
     AudioSys.pauseAmb(R.paused);
   });
-  $('roRestart').addEventListener('click', function(){ royStart(R.fmt, R.pair, R.pick, 0, false); });
+  $('roRestart').addEventListener('click', function(){ royStart(R.fmt, R.pair, R.pick, 0, false, 0, R.botCfg); });
   $('btnRoReplay').addEventListener('click', function(){ royReplayMatch(); });
-  $('btnRoAgain').addEventListener('click', function(){ royStart(R.fmt, R.pair, R.pick, 0, false); });
+  $('btnRoAgain').addEventListener('click', function(){ royStart(R.fmt, R.pair, R.pick, 0, false, 0, R.botCfg); });
   $('btnRoNew').addEventListener('click', function(){ royOpenPick(); });
   $('btnRoTitle').addEventListener('click', function(){ royToTitle(); });
   $('btnArena').addEventListener('click', function(){ AudioSys.init(); openArenaPick(); });
@@ -4349,6 +4955,7 @@ function boot(){
     if(R.active) roySizeCanvas();
   });
 
+  botInit();
   refreshTitle();
   lastPerf = performance.now();
   requestAnimationFrame(frame);
@@ -4424,6 +5031,21 @@ window.BC_DEBUG = {
   closeStats: closeStats,
   cancelPendingBet: cancelPendingBet,
   setKillcam: function(on){ R.killcamOn = !!on; },
+  BOT_API: BOT_API,
+  BOT_SEL: BOT_SEL,
+  BOT_SKINS: BOT_SKINS,
+  BOT_PRESETS: BOT_PRESETS,
+  BOT_COPY: { json:BOT_PROMPT_JSON, js:BOT_PROMPT_JS, api:BOT_API_DOC },
+  BOT_DEFAULT: { json:BOT_DEFAULT_JSON, js:BOT_DEFAULT_JS },
+  royStartBot: royStartBot,
+  botOpen: botOpen,
+  botBuildUi: buildBotUi,
+  botResolve: botResolve,
+  botParseJson: botParseJson,
+  botCompileJs: botCompileJs,
+  botNormStrategy: botNormStrategy,
+  botApplyPreset: botApplyPreset,
+  botRefreshBadge: botRefreshBadge,
   KC: { LEAD: ROY_KC_LEAD, SLOW: ROY_KC_SLOW, STILL_MS: ROY_KC_STILL_MS, ZOOM: ROY_KC_ZOOM },
   audioLog: function(){ return AudioSys.log(); }
 };
